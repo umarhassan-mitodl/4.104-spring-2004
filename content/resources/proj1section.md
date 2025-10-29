@@ -4,8 +4,6 @@ description: Project 1, Public Bathroom, Assignment 3.
 file: /courses/4-104-architectural-design-intentions-spring-2004/d9c9c993d8d4245509ff2efe875f13d3_proj1section.pdf
 file_size: 18103
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -4,8 +4,6 @@ description: ''
 file: /courses/4-104-architectural-design-intentions-spring-2004/1bebb0b713360c986a0a421f213a303b_final.pdf
 file_size: 157676
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
